@@ -13,16 +13,16 @@
 - [x] Repo is **public** on GitHub (GitLab/Bitbucket not allowed)
 - [x] OSS license file visible in the About section
 - [x] `/.kiro` at the root with specs, hooks, steering, and NOT in `.gitignore`
-- [ ] All code written during Oct 30 to Dec 4, 2026; pre-existing code disclosed
+- [x] All code written during Oct 30 to Dec 4, 2026; pre-existing code disclosed (first commit 2026-11-13; no pre-existing project code)
 - [ ] (Skeleton Crew only) two apps in separate folders
 
 ## Submission items
 - [x] GitHub repo URL: https://github.com/7vignesh/warden
 - [x] Live app URL: https://7vignesh.github.io/warden/ (no login needed) (judge credentials in the private field if login needed)
 - [ ] Project description
-- [ ] Demo video: under 3 minutes, public on YouTube, shows the app running, no copyrighted music
+- [x] Demo video: under 3 minutes, public on YouTube, shows the app running, no copyrighted music: https://youtu.be/CdetlAAuGM0 (2:30; music CC BY 4.0, credited)
 - [x] "How I used Kiro" write-up (see docs/KIRO_USAGE.md)
-- [ ] Everything in English (or translated)
+- [x] Everything in English (or translated)
 
 ## Bonus prizes
 - [ ] Best Startup Project: verify eligibility in Official Rules

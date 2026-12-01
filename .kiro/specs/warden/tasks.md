@@ -70,7 +70,7 @@ Start only after 4.8 is recorded.
 - [x] 7.1 README: problem, solution, limitations (Simulator is rule-based; AI mode needs WebGPU), benchmark table, run steps. _R10.3, R10.5_
 - [x] 7.2 Deploy to GitHub Pages; test in a logged-out browser and in a no-WebGPU browser. _R10.1, R10.4_
 - [x] 7.3 Confirm repo is public, license visible, `.kiro/` committed and not ignored. _R10.2_
-- [ ] 7.4 Record demo video under 3:00: hook in 20 seconds, Level 1 and 2 gameplay, one AI-mode run, 30 seconds inside Kiro (specs, hook, property test run), pitch. 
+- [x] 7.4 Record demo video under 3:00: hook in 20 seconds, Level 1 and 2 gameplay, one AI-mode run, 30 seconds inside Kiro (specs, hook, property test run), pitch. 
 - [ ] 7.5 Fill in `docs/SUBMISSION_CHECKLIST.md` and submit on Devpost well before the deadline.
 
 ### Ship plan (2026-11-24, after an outside review of the repo against the judging criteria)

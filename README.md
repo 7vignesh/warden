@@ -4,6 +4,8 @@
 
 **Play it:** https://7vignesh.github.io/warden/ (no login, no keys, runs entirely in your browser)
 
+**Demo video (2:30):** https://youtu.be/CdetlAAuGM0
+
 **Status:** All three levels are playable in Simulator mode. AI mode is experimental. Progress: [.kiro/specs/warden/tasks.md](.kiro/specs/warden/tasks.md).
 
 ## The problem
